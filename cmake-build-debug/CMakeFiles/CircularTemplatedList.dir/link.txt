@@ -1,0 +1,3 @@
+"C:\Users\heyit\OneDrive\Desktop\New folder\CLion 2025.2.1\bin\cmake\win\x64\bin\cmake.exe" -E rm -f CMakeFiles\CircularTemplatedList.dir/objects.a
+C:\Users\heyit\OneDrive\Desktop\NEWFOL~1\CLION2~1.1\bin\mingw\bin\ar.exe qc CMakeFiles\CircularTemplatedList.dir/objects.a @CMakeFiles\CircularTemplatedList.dir\objects1.rsp
+C:\Users\heyit\OneDrive\Desktop\NEWFOL~1\CLION2~1.1\bin\mingw\bin\G__~1.EXE -g -Wl,--whole-archive CMakeFiles\CircularTemplatedList.dir/objects.a -Wl,--no-whole-archive -o CircularTemplatedList.exe -Wl,--out-implib,libCircularTemplatedList.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\CircularTemplatedList.dir\linkLibs.rsp
